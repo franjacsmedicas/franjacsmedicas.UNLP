@@ -229,16 +229,13 @@ header .nav .mark * {
 
 
 <style id="transport-dropdown-style">
-.transport-access{padding:26px 0 0}
-.transport-dropdown{max-width:850px;margin:0 auto;border:1px solid #68152b;border-radius:12px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.08);overflow:hidden}
-.transport-dropdown summary{list-style:none;cursor:pointer;background:#68152b;color:#fff!important;-webkit-text-fill-color:#fff!important;padding:17px 20px;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:space-between;text-transform:uppercase;letter-spacing:.4px}
-.transport-dropdown summary::-webkit-details-marker{display:none}
-.transport-dropdown summary:after{content:"+";font-size:25px;line-height:1;font-weight:400}
-.transport-dropdown[open] summary:after{content:"−"}
-.transport-dropdown-content{padding:20px 22px 22px;color:#222!important}
-.transport-dropdown-content p{color:#555!important;font-size:14px;margin:0 0 15px}
-.transport-open{display:inline-block;background:#68152b;color:#fff!important;-webkit-text-fill-color:#fff!important;padding:11px 16px;border-radius:8px;font-size:13px;font-weight:800}
-.transport-open:hover{background:#430d1c}
+.transport-material details{margin-top:22px}
+.transport-material details summary{list-style:none;cursor:pointer;display:inline-block}
+.transport-material details summary::-webkit-details-marker{display:none}
+.transport-material details summary:after{content:"  +";font-size:16px}
+.transport-material details[open] summary:after{content:"  −"}
+.transport-material .transport-dropdown-content{padding-top:16px}
+.transport-material .transport-dropdown-content .material-btn{margin:0}
 </style>
 
 </head>
@@ -266,15 +263,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section>
 <span class="label">Materiales</span><h2 class="title">Preparados para vos</h2>
 <p class="desc">Materiales elaborados para acompañarte durante el ingreso 2027. Podés abrirlos online o descargarlos para tenerlos siempre a mano.</p>
-<div class="transport-access">
-<details class="transport-dropdown">
-<summary>Cómo llegar a las sedes</summary>
-<div class="transport-dropdown-content">
-<p>Consultá las líneas de colectivo y las paradas para llegar a las sedes de Ciencias Médicas desde la Estación de Trenes o la Terminal de Ómnibus.</p>
-<a href="transporte.html" class="transport-open">Ver recorridos y paradas</a>
-</div>
-</details>
-</div>
+
 <div class="materials">
 <div class="material">
 <span class="material-tag">Guía para ingresantes · 2027</span>
@@ -293,6 +282,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="material-btn" href="TODO%20LO%20QUE%20NECESITAS_20261001_145007_0000.pdf" target="_blank" rel="noopener">Ver PDF</a>
 <a class="material-btn alt" href="TODO%20LO%20QUE%20NECESITAS_20261001_145007_0000.pdf" download>Descargar</a>
 </div>
+</div>
+<div class="material transport-material">
+<span class="material-tag">Orientación para ingresantes</span>
+<h3>Cómo llegar a las sedes</h3>
+<p>Encontrá las líneas de colectivo y las paradas para llegar a las sedes de Ciencias Médicas desde la Estación de Trenes o la Terminal de Ómnibus.</p>
+<details class="transport-dropdown">
+<summary class="material-btn">Ver recorridos y paradas</summary>
+<div class="transport-dropdown-content">
+<a href="transporte.html" class="material-btn alt">Abrir guía de transporte</a>
+</div>
+</details>
 </div>
 </div>
 
