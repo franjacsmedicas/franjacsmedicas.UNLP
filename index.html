@@ -558,6 +558,57 @@
         }
 
         /* =========================
+           HISTORIA
+        ========================= */
+        .history {
+            background: #f7f5f6;
+        }
+
+        .history-content {
+            display: grid;
+            grid-template-columns: 1.5fr .8fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .history-copy p {
+            max-width: 720px;
+            margin-top: 18px;
+            color: #5f5a5c;
+        }
+
+        .history-year {
+            min-height: 250px;
+            padding: 35px;
+            border-radius: var(--radio);
+            background: var(--bordo);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            box-shadow: var(--sombra);
+        }
+
+        .history-year span {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .history-year strong {
+            font-family: "Anton", sans-serif;
+            font-size: clamp(65px, 9vw, 100px);
+            line-height: 1.1;
+        }
+
+        .history-year small {
+            color: rgba(255,255,255,.82);
+            font-size: 13px;
+        }
+
+        /* =========================
            CTA
         ========================= */
 
@@ -931,6 +982,7 @@ section.hero .hero-buttons a.btn-primary span{
                 
                 <li><a href="herramientas-interactivas.html">Herramientas interactivas</a></li>
                 <li><a href="migrantes.html">Migrantes</a></li>
+                <li><a href="#historia">Historia</a></li>
                 <li><a href="contacto.html" class="nav-button">Contacto</a></li>
             </ul>
 
@@ -1258,6 +1310,33 @@ section.hero .hero-buttons a.btn-primary span{
 
 
         <!-- =========================
+             HISTORIA DE FRANJA MORADA
+        ========================= -->
+        <section class="history" id="historia">
+            <div class="container history-content fade-in">
+                <div class="history-copy">
+                    <span class="section-label">Nuestras raíces</span>
+                    <h2 class="section-title">Historia de la Franja Morada</h2>
+                    <p>
+                        Franja Morada tiene sus raíces en el movimiento de la Reforma Universitaria de 1918,
+                        nacido en Córdoba, que transformó la universidad argentina al impulsar principios
+                        como la autonomía, el cogobierno y la libertad de cátedra.
+                    </p>
+                    <p>
+                        Como organización nacional, se constituyó en 1967 a partir del encuentro de agrupaciones
+                        estudiantiles reformistas de distintas universidades del país. Desde entonces, sostiene
+                        el compromiso con la educación pública, la democracia y la participación estudiantil.
+                    </p>
+                </div>
+                <div class="history-year" aria-label="1967, constitución nacional de Franja Morada">
+                    <span>Desde</span>
+                    <strong>1967</strong>
+                    <small>Una historia de compromiso reformista</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
              CTA
         ========================= -->
 
@@ -1320,6 +1399,7 @@ section.hero .hero-buttons a.btn-primary span{
                     <li><a href="#recursos">Recursos</a></li>
                     <li><a href="#novedades">Novedades</a></li>
                     <li><a href="#propuestas">Propuestas</a></li>
+                    <li><a href="#historia">Historia de Franja Morada</a></li>
                 </ul>
 
             </div>
